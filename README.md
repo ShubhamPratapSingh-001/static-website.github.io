@@ -87,4 +87,4 @@ This project is open-source and available under the MIT License.
 ## 👤 Author
 
 Shubham Pratap Singh
-GitHub: https://github.com/Shubhampratapsingh-001.github.io 
+GitHub: https://github.com/ShubhamPratapSingh-001
